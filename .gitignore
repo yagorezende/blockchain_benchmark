@@ -1,0 +1,12 @@
+.venv
+.ideia/
+.idea/*
+output/*
+!output/.gitkeep
+.env
+.env_eth
+*.zip
+__pycache__/
+*.pyc
+fabric
+*.png

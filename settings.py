@@ -1,0 +1,14 @@
+import os
+
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+SM_CHAIN_ADDRESS = os.environ.get('SM_CHAIN_ADDRESS', 'http://localhost:8545')
+SM_CREDENTIALS_PK = os.environ.get('SM_CREDENTIALS_PK', '0x0')
+SM_ABAC_EVENTS_ADDRESS = os.environ.get('SM_ABAC_EVENTS_ADDRESS', '0x0')
+SM_EVALUATION_POINT_ADDRESS = os.environ.get('SM_EVALUATION_POINT_ADDRESS', '0x0')
+SM_EVALUATION_POINT_ABI_PATH = os.environ.get('SM_EVALUATION_POINT_ABI_PATH', '0x0')
+SM_ABAC_EVENTS_ABI_PATH = os.environ.get('SM_ABAC_EVENTS_ABI_PATH', '0x0')
+SM_ACCESS_TOKEN_URL = os.environ.get('SM_ACCESS_TOKEN_URL')
+SM_ACCESS_TOKEN_CLIENT_ID = os.environ.get('SM_ACCESS_TOKEN_CLIENT_ID')
+SM_ACCESS_TOKEN_CLIENT_SECRET = os.environ.get('SM_ACCESS_TOKEN_CLIENT_SECRET')
+SM_EVALUATE_REQUEST_ENDPOINT = os.environ.get('SM_EVALUATE_REQUEST_ENDPOINT')
